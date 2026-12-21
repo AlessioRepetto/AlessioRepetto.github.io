@@ -16,6 +16,7 @@ Static one-page personal website for GitHub Pages.
     ├── air-quality-pm25.png
     ├── air-quality-shap.png
     ├── la-parola-data-header.png
+    ├── kachi_anova.png
     └── automated-press-review-logo.png
 ```
 
